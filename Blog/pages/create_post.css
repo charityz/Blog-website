@@ -1,0 +1,139 @@
+/* create_post.css */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #f4f7fa;
+  background-image: url('./create_image.jpg');
+  color: #333;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.navbar {
+  background-color: #2d3e50;
+  color: #fff;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.navbar h1 {
+  font-size: 1.8rem;
+}
+
+.nav-links {
+  list-style: none;
+}
+
+.nav-links li {
+  display: inline-block;
+  margin-left: 20px;
+}
+
+.nav-links a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #f0a500;
+}
+
+.content {
+  padding: 2rem;
+  max-width: 700px;
+  margin: 2rem auto;
+  background: #2d3e50;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.postContent {
+  width: 200%;
+  padding: 1rem;
+  max-height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-top: 50px;
+}
+
+
+.input, .textarea {
+  width: 100%;
+  padding: 1rem;
+  margin: 1rem 0;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+.input:focus, .textarea:focus {
+  border-color: #2d3e50;
+  outline: none;
+}
+
+.textarea {
+  height: 200px;
+  resize: vertical;
+}
+
+.btn {
+  background-color: #2d3e50;
+  color: white;
+  padding: 0.9rem 1.5rem;
+  margin:5px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.btn:hover {
+  background-color: #1f2c3a;
+}
+
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: center;
+  display: none;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.success {
+  background-color: #d4edda;
+  color: green;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}

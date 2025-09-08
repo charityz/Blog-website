@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>DailyTales Blog</title>
+  <link rel="stylesheet" href="./home.css" />
+</head>
+
+<body>
+ <!-- Post Popup Modal -->
+<div id="postPopupOverlay" class="popup-overlay">
+  <div class="popup-box">
+    <span class="close-popup" id="closePopup">&times;</span>
+    <h2>Post Details</h2>
+    <div id="popup-posts-container">
+      <div class="all-posts"></div>
+      <span class="messageShow"></span>
+      <!-- Injected post content goes here -->
+    </div>
+  </div>
+</div>
+
+  <nav class="navbar">
+    <h1>DAILYTALES </h1>
+  
+</div>
+    
+    <div class="nav-links">
+      <a href="#" id="homeLink">Home</a>
+      <a href="#" id="about-us">About Us</a>
+      <a href="#">Contact Us</a>
+
+    <div class="search-container">
+        <input class="searchBox" type="text" id="searchInput" placeholder="Search posts..." />
+        <button type="button" class="search-btn">🔍</button>
+    </div>
+
+      <a href="#" id="loginLink" class="login-btn" >Login</a>
+      <a href="#" id="registerLink">Register</a>
+    </div>
+  </nav>
+  
+  
+    <div class="background"></div>
+  
+  
+  <div class="content">
+    <h1>Welcome to DailyTales ✨</h1>
+    <span class="close", id="closeGetStartedLink">&times;</span>
+    <p>Discover stories, ideas, and experiences from amazing people.</p>
+     <button id="get-btn" class="btn" type="submit">Get Started</button>
+    <div id="posts-container">
+  <!-- Posts will populate here -->
+</div>
+
+    <!-- <h4>Lorem ipsum dolor sit amet consectetur adipisicing elit. Amet veritatis magni neque architecto dicta
+      repellendus eum voluptatum tenetur, perferendis harum quae fugit, debitis maxime distinctio id repudiandae 
+      consequatur optio voluptas illum atque? Sapiente, quaerat, id at doloremque aspernatur voluptatibus dicta
+      eum quo totam perferendis recusandae rerum est exercitationem? Repellendus esse at facere corrupti rem, 
+      laborum maxime tempora tempore, consequuntur sapiente optio quam quod consectetur temporibus molestiae, 
+      nobis officiis in dolore amet. Quisquam, iure? Quo at rem reiciendis nam illum ab non distinctio dolor culpa
+      consequuntur quia, molestiae laboriosam est, dignissimos accusantium. Eligendi facere cupiditate, fugit modi 
+      explicabo ut nobis? Id voluptate, sed nam molestiae ea ad corporis obcaecati odit quidem delectus quam tempora
+      repudiandae eius harum laboriosam illum? Corrupti iste, omnis nulla vitae commodi odit in suscipit voluptatem
+      temporibus quas autem a eaque, dolor voluptate soluta error laudantium nihil ad nisi similique aut. Ea nemo iure labore dolore? Inventore,
+      voluptatibus omnis. Expedita beatae veniam mollitia modi voluptatibus maxime repudiandae sit ducimus qui quaerat velit amet sint cupiditate aliquam,
+      sunt totam nam tempora numquam deserunt voluptas quas officia architecto itaque! Veniam quibusdam iusto quasi ab ad dolorum illum
+      corporis similique, nam optio at dicta error molestiae excepturi reprehenderit voluptas tempora inventore?</h4> -->
+     
+      
+    </div>
+
+
+    
+    
+    <!-- Register Modal -->
+    <div id="registerModal" class="modal">
+      <div class="modal-content">
+        <span class="close" id="closeRegister">&times;</span>
+        <h2>Register</h2>
+        <form id="registerForm">
+    <div id="errorMessage" class="error"></div>
+    <div id="successMessage" class="success" ></div>
+
+    <input id="fullName" type="text" name="fullName" placeholder="Full Name">
+    <input id="email" type="text" name="email" placeholder="Email">
+    <input id="username" type="text" name="username" placeholder="UserName">
+    <input id="password" type="text" name="password" placeholder="Password">
+    <input id="phone_number" type="text" name="phone_number" placeholder="Phone Number">
+    <input id="address" type="text" name="address" placeholder="Address" >
+    <input id="date_of_birth" type="text" name="date_of_birth" placeholder="Date Of Birth">
+    
+    <button type="button" id="reg-button">Already have an Account? Click here</button>
+    <button id="registerBtn" class="modalFormReg" type="submit">Register</button>
+  </form>
+  </div>
+</div>
+
+<!-- Login Modal -->
+<div id="loginModal" class="modal">
+  <div class="modal-content">
+    <span class="close" id="closeLogin">&times;</span>
+    <h2>Login</h2>
+    <form id="loginForm">
+    <div id="loginErrorMessage" class="error"></div>
+    <div id="loginSuccessMessage" class="success" ></div>
+    <input id="Username"   type="text" name="username" placeholder="Username">
+    <input id="Password" type="text" name="password" placeholder="Password">
+    <button type="button"  id="login-btn"> Don't have an Account? Click here</button>
+    <button id="loginBtn" class="modalFormReg"  type="submit">Login</button>
+    </form>
+  </div>
+</div>
+
+<script type="module" src="./home.js"></script>
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+
+
+  <!-- Read More Modal -->
+<div id="postModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalAuthorDate"></p>
+    <img id="modalImage" src="" alt="Post Image"/>
+    <div id="modalContent"></div>
+  </div>
+</div>
+</body>
+
+</html>
+

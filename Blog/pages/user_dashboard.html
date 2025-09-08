@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>User Dashboard</title>
+  <link rel="stylesheet" href="./user_dashboard.css" />
+</head>
+<body>
+   <!-- Post Popup Modal -->
+<div id="postPopupOverlay" class="popup-overlay">
+  <div class="popup-box">
+    <span class="close-popup" id="closePopup">&times;</span>
+    <h2>Post Details</h2>
+    <div id="popup-posts-container">
+      <div class="all-posts"></div>
+      <span class="messageShow"></span>
+      <!-- Injected post content goes here -->
+    </div>
+  </div>
+</div>
+  <nav class="navbar">
+    <!-- <h1 class="logo">User Dashboard</h1> -->
+    <h1 class="logo">Welcome to your dashboard</h1>
+      
+    <ul class="nav-links">
+      <li><a href="#">Home</a></li>
+      <li> <a href="#" id="about-us">About Us</a></li>
+      <li><a href="#" id="createBtn">Create</a></li>
+      <div class="search-container">
+        <input class="searchBox" type="text" id="searchInput" placeholder="Search posts..." />
+        <button type="button" class="search-btn">🔍</button>
+    </div>
+      <button><a href="#" id="logoutBtn">Logout</a></button>
+    </ul>
+  </nav>
+  
+  <div class="content" id="dashboardContent">
+
+    
+    <p>Select an action from the navbar above.</p>
+  </div>
+
+  <!-- <div id="postModal" class="modal">
+  <div id="modalContent" class="modal-content">
+    Post content injected here
+  </div>
+</div> -->
+
+  
+  <div id="posts-container">
+    <!-- Posts will populate here -->
+  </div>
+
+     <!-- Read More Modal -->
+<div id="postModal" class="modal">
+  <div class="modal-content">
+    <span id="closeModal" class="close">&times;</span>
+    <h2 id="modalTitle"></h2>
+    <p id="modalAuthorDate"></p>
+    <div id="modalContent"></div>
+  </div>
+</div>
+  
+  <script src="./user_dashboard.js"></script>
+</body>
+</html>

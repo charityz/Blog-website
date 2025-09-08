@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./About_us.css">
+</head>
+<body>
+    <div class="about-container">
+       <a href="#" onclick="goBackHome()" class="back-home">← Back to Homepage</a>
+
+    <h1>About DailyTales</h1>
+    <p>Welcome to <strong>DailyTales</strong>, where every story finds a voice and every voice finds a reader.</p>
+    <p>We believe that the world is made richer through stories — stories of joy, struggle, triumph, growth, and discovery. Whether it’s a heartfelt journal entry, a deep dive into a topic you love, or an inspiring moment worth sharing, <strong>DailyTales</strong> gives writers a space to be heard and readers a place to connect.</p>
+    <p><strong>🌍 Our Mission:</strong><br/>To build a community-powered platform that encourages self-expression, creative storytelling, and meaningful dialogue — one post at a time.</p>
+    <p><strong>✍️ For Writers:</strong><br/>DailyTales gives you a clean, distraction-free space to share your thoughts, experiences, and ideas with a real audience. Your words matter here.</p>
+    <p><strong>📖 For Readers:</strong><br/>Whether you're browsing during your morning coffee or winding down after a long day, DailyTales is your destination for fresh perspectives, honest reflections, and stories that move you.</p>
+    <p><strong>❤️ Why We Exist:</strong><br/>Because we know that in every person, there's a tale worth telling — and someone out there who needs to hear it.</p>
+    <p>So, whether you're a passionate storyteller or a curious soul looking for inspiration, welcome to the table. <em>Pull up a chair. Your story belongs here.</em></p>
+
+    </div>
+
+    <script>
+  function goBackHome() {
+    const user = JSON.parse(localStorage.getItem("user"));
+    if (user && user.id) {
+      window.location.href = "user_dashboard.html";
+    } else {
+      window.location.href = "home.html";
+    }
+  }
+</script>
+
+
+
+</body>
+</html>

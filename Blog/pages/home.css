@@ -1,0 +1,517 @@
+/* === Reset and Base === */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-image: url('./floweree.jpg');
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+  height: 100%;
+  width: 100%;
+  text-align: center;
+  padding: 20px;
+  overflow-x: hidden;
+}
+
+
+.background {
+  filter: blur(20px);
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  z-index: -1;
+}
+
+
+.navbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 15px 30px;
+  background-color: rgba(50, 49, 49, 0.64);
+  display: flex;
+  z-index: 1000;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+  margin-left: auto; 
+}
+
+.navbar a {
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.navbar a:hover {
+  color: #ffd700;
+}
+
+
+.content {
+  margin-top: 100px; 
+  padding: 20px;
+  color: white;
+  text-shadow: 0 2px 5px rgba(45, 44, 44, 0.7);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+h1 {
+  font-size: 2.2rem;
+  font-weight: 1000;
+  color: #fdecec;
+}
+
+p {
+  font-size: 1.1rem;
+  color: #fdecec;
+  font-weight: 600;
+  margin: 10px 0 20px;
+}
+
+/* === Buttons === */
+.btn {
+  padding: 12px 24px;
+  background-color: #0077cc;
+  color: #fff;
+  border: none;
+  border-radius: 25px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background-color 0.3s ease;
+}
+
+/* .login-btn{
+  background-color: transparent;
+  border: 2px solid;
+  color: white;
+  font-weight: 600;
+  padding: 6px 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+
+} */
+
+
+.btn:hover {
+  background-color: #005fa3;
+}
+
+/* Optional container (if needed in future) */
+.container {
+  width: 90%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.modal {
+  display: none; /* Hidden by default, JS will show it */
+  position: fixed;
+  top: 0;
+  margin-top: 50px;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background-color: transparent;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  display: flex; 
+}
+
+.modal-content {
+  background: rgba(255, 255, 255, 0.15); 
+  backdrop-filter: blur(12px); 
+  -webkit-backdrop-filter: blur(12px); 
+  padding: 30px;
+  border-radius: 16px;
+  width: 90%;
+  max-width: 400px;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.25);
+  position: relative;
+  text-align: center;
+}
+
+@keyframes popupFade {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.modal-content {
+  animation: popupFade 0.3s ease-in-out;
+}
+
+
+
+.modal-content input {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.modal-content button {
+  padding: 10px 20px;
+  background: #0077cc;
+  border: none;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+
+.message {
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  font-size: 14px;
+  text-align: center;
+  display: none;
+}
+
+.error {
+  background-color: #f8d7da;
+  color: red;
+}
+
+.success {
+  background-color: #d4edda;
+  color: green;
+}
+
+.spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid #3498db;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 0.8s linear infinite;
+  margin: 0 auto;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* .post {
+  background: #fff;
+  padding: 1rem;
+  margin: 1rem auto;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 5px rgba(0,0,0,0.1);
+} */
+
+#posts-container {
+  /* display: flex; */
+  display: grid;
+  flex-direction: column;
+  gap: 20px;
+  padding: 2rem;
+  max-width: 100%;
+  margin: 0 auto;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 3rem;
+  /* padding: 2rem; */
+}
+
+
+.post {
+  background-color: rgb(72, 69, 69);
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  padding: 1.5rem;
+  transition: box-shadow 0.3s ease;
+}
+
+.post:hover {
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+.post img {
+  max-width: 100%;
+  border-radius: 8px;
+  margin-top: 1rem;
+}
+
+.modalImage{
+  width: 100%; 
+  border-radius: 8px; 
+  margin: 10px 0;
+
+}
+
+.post-actions {
+  margin-top: 1rem;
+}
+
+.edit-btn, .delete-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 1.1rem;
+  margin-left: 0.5rem;
+}
+
+.edit-btn:hover, .delete-btn:hover {
+  text-decoration: underline;
+}
+
+
+.modal {
+  display: none;
+  position: fixed;
+  z-index: 999;
+  padding-top: 60px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow-y: auto;
+  background-color: rgba(0,0,0,0.6);
+}
+
+.modal-content {
+  background-color: #fff;
+  margin: auto;
+  padding: 20px;
+  border-radius: 10px;
+  width: 80%;
+  max-width: 600px;
+  color: #333;
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.close {
+  float: right;
+  font-size: 24px;
+  font-weight: bold;
+  cursor: pointer;
+  color: #888;
+}
+
+.close:hover {
+  color: #000;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+
+#searchInput {
+  padding: 5px 10px;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  width: 200px;
+  transition: 0.3s ease;
+}
+
+#searchInput:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.4);
+}
+
+.search-container{
+  margin-top: -8px;
+  display: flex;
+}
+.searchBox{
+  position: relative;
+  
+}
+.search-btn{
+  background: white;
+  position: absolute;
+  top: 25px;
+  right: 200px;
+  box-sizing: border-box;
+  border: none;
+  border-radius: 10px;
+  font-size: 18px;
+  cursor:pointer;
+  height: 40%;
+  width: 40px;
+  padding: 2px;
+
+}
+
+.loader {
+  border: 10px solid #f3f3f3; /* Light grey */
+  border-top: 10px solid #3498db; /* Blue */
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  animation: spin 2s linear infinite;
+}
+
+.loaderall{
+  display: block;
+  position: absolute;
+  top: 50%;
+  bottom: 0px;
+ 
+   width: 80px;
+  height: 80px;
+  border: 16px solid #f3f3f3; /* Light grey */
+  border-top: 16px solid #3498db; /* Blue */
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Fullscreen dark background */
+.popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100vw;
+  height: 100vh;
+  background: rgba(0, 0, 0, 0.7);
+  backdrop-filter: blur(5px);
+  display: none; /* Hidden by default */
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+/* Centered white popup */
+.popup-box {
+  background: #fff;
+  border-radius: 15px;
+  padding: 30px;
+  max-width: 800px;
+  width: 90%;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+}
+
+.popup-box > #popup-posts-container > .all-posts> p{
+  color: gray;
+}
+
+.popup-box > #popup-posts-container > .all-posts> h2, h3{
+
+  color: black;
+}
+
+
+
+/* Close button */
+.close-popup {
+  position: absolute;
+  top: 40px;
+  right: 20px;
+  font-size: 24px;
+  color: #333;
+  cursor: pointer;
+}
+
+
+/* Unique DailyTales post card */
+.dailytales-card {
+  background: #fdfdfc;
+  border-left: 4px solid #007bff;
+  border-radius: 12px;
+  padding: 20px 25px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+  transition: transform 0.2s ease;
+}
+
+.dailytales-card:hover {
+  transform: scale(1.01);
+}
+
+.dailytales-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  margin-bottom: 8px;
+}
+
+.dailytales-header h2 {
+  font-size: 1.6rem;
+  margin: 0;
+  color: #222;
+}
+
+.dailytales-header span {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.dailytales-author {
+  font-style: italic;
+  font-size: 0.95rem;
+  color: #555;
+  margin-bottom: 12px;
+}
+
+.dailytales-snippet {
+  font-size: 1rem;
+  color: #333;
+  line-height: 1.6;
+}
+
+.dailytales-actions {
+  margin-top: 15px;
+}
+
+.dailytales-actions .readMoreBtn {
+  /* background: transparent; */
+  background-color: rgb(48, 48, 42);
+  color: yellow;
+  border: 1px solid #007bff;
+  padding: 8px 14px;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+#postModal{
+  display: none;
+  z-index: 9999;
+}
+
+.dailytales-actions .readMoreBtn:hover {
+  background: #007bff;
+  color: #fff;
+}

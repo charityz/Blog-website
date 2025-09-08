@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./update_post.css">
+</head>
+
+<!-- <form id="updateForm">
+  <input type="text" id="title" placeholder="Title" required />
+  <textarea id="content" placeholder="Content" rows="10" required></textarea>
+  <button type="submit">Update Post</button>
+</form> -->
+
+<body>
+    <nav class="navbar">
+    <h1>Update Your Post</h1>
+    <ul class="nav-links">
+      <li><a href="user_dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+    <input id="postId" type="text" placeholder="Post ID" class="input" />
+    <input id="postTitle" type="text" placeholder="New Title" class="input" />
+    <textarea id="postContent" placeholder="Update your content here..." class="textarea"></textarea>
+    <button id="updatePost" class="btn">Update Post</button>
+
+    <p id="errormessage" class="error"></p>
+    <p id="successmessage" class="success"></p>
+  </div>
+
+  <script src="./update_post.js"></script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./create_post.css">
+</head>
+<body>
+    <nav class="navbar">
+    <h1>Create New Post</h1>
+    <ul class="nav-links">
+      <li><a href="user_dashboard.html">Dashboard</a></li>
+    </ul>
+  </nav>
+
+  <div class="content">
+    <div id="errormessage" class="error"></div>
+    <div id="successmessage" class="success" ></div>
+    <input id="postTitle" type="text" placeholder="Title" class="input">
+    <input id="image_url" type="text"  placeholder="Post Image URL (optional)" />
+    
+    <textarea id="postContent" placeholder="Write your post here..." class="textarea"></textarea>
+    <button id="submitPost" class="btn">Create Post</button>
+  </div>
+
+  <script src="./create_post.js"></script>
+</body>
+</html>
